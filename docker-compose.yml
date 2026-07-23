@@ -1,10 +1,12 @@
 # Local test environment simulating a server with the goaccess binary.
 #
 #   docker compose build
-#   docker compose run --rm tests            # run the Pest suite (incl. real goaccess)
-#   docker compose run --rm tests bash       # shell in for poking around
-#   docker compose run --rm tests php artisan goaccess:generate default
+#   docker compose run --rm tests          # run the Pest suite (incl. real goaccess)
+#   docker compose run --rm tests sh -lc "composer install && vendor/bin/pest --filter=GenerateReportCommandTest"
+#   docker compose run --rm tests bash     # shell in for poking around
 #
+# The package is bind-mounted, so edits to src/ and tests/ are picked up
+# immediately. `vendor/` is written into the mounted directory (git-ignored).
 services:
   tests:
     build:
@@ -13,13 +15,11 @@ services:
     working_dir: /app
     volumes:
       - .:/app
-      - composer-cache:/root/.composer/cache
+      - composer-cache:/composer-cache
     environment:
       COMPOSER_ALLOW_SUPERUSER: "1"
-    # Install deps against the mounted source, then run the suite.
-    command: >
-      sh -c "composer install --no-interaction --prefer-dist &&
-             vendor/bin/pest"
+    # Default command comes from the image (composer install + pest). Override
+    # per-run to target specific tests or drop into a shell.
 
 volumes:
   composer-cache:

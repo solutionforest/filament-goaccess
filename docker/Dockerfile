@@ -1,5 +1,6 @@
 # Test/dev image: PHP 8.3 CLI + the real goaccess binary + Composer.
-# Lets managed-mode tests run against a real goaccess without host installs.
+# Runs the package's Pest suite (including the managed-mode integration test
+# that shells out to a real `goaccess`) without any host install.
 FROM php:8.3-cli
 
 RUN apt-get update \
@@ -9,16 +10,16 @@ RUN apt-get update \
         unzip \
         libzip-dev \
     && docker-php-ext-install zip \
+    && goaccess --version | head -1 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
-ENV COMPOSER_ALLOW_SUPERUSER=1
+ENV COMPOSER_ALLOW_SUPERUSER=1 \
+    COMPOSER_CACHE_DIR=/composer-cache
 
 WORKDIR /app
 
-# Warm the dependency cache; source is bind-mounted at runtime.
-COPY composer.json ./
-RUN composer install --no-interaction --no-scripts --prefer-dist || true
-
-CMD ["vendor/bin/pest"]
+# Source is bind-mounted at runtime (see docker-compose.yml), so install deps
+# then run the suite on each invocation. Cache lives in a named volume.
+CMD ["sh", "-lc", "composer install --no-interaction --prefer-dist && vendor/bin/pest"]

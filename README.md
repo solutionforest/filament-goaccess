@@ -240,14 +240,17 @@ composer test
 
 ### Docker (real goaccess, no host install)
 
-A ready-made image bundles PHP 8.3 + the `goaccess` binary so the managed-mode path is fully exercised:
+A ready-made image bundles PHP 8.3 + the `goaccess` binary, so the managed-mode
+integration test runs against a real binary without installing anything on your host:
 
 ```bash
 docker compose build
-docker compose run --rm tests                              # full suite incl. real goaccess
-docker compose run --rm tests php artisan goaccess:generate default
-docker compose run --rm tests bash                         # poke around
+docker compose run --rm tests            # composer install + full Pest suite (incl. real goaccess)
+docker compose run --rm tests bash       # shell in to poke around
 ```
+
+This runs the **package test suite**, not a full Laravel app. To see the dashboard
+in a browser, use the demo app in [`playground/`](playground/).
 
 ---
 
