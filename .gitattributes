@@ -1,0 +1,14 @@
+# Keep dev-only paths out of the distributed Composer package.
+/playground        export-ignore
+/tests             export-ignore
+/art               export-ignore
+/docker            export-ignore
+/.github           export-ignore
+docker-compose.yml export-ignore
+phpunit.xml        export-ignore
+.gitattributes     export-ignore
+.gitignore         export-ignore
+.editorconfig      export-ignore
+
+*.md               diff
+*.php              diff=php

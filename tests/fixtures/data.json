@@ -1,0 +1,82 @@
+{
+    "general": {
+        "date_time": "2024-01-16 10:20:00",
+        "total_requests": 1000,
+        "valid_requests": 940,
+        "failed_requests": 60,
+        "generation_time": 1705400400,
+        "unique_visitors": 220,
+        "referrers": 12,
+        "log_size": 2450000,
+        "bandwidth": 78500000,
+        "not_found": 34,
+        "unique_files": 180,
+        "static_files": 90,
+        "log_path": "/var/log/nginx/access.log"
+    },
+    "requests": {
+        "data": [
+            { "hits": { "count": 300, "percent": 30.0 }, "visitors": { "count": 120, "percent": 54.5 }, "bytes": { "count": 12000000 }, "method": "GET", "protocol": "HTTP/1.1", "data": "/" },
+            { "hits": { "count": 210, "percent": 21.0 }, "visitors": { "count": 95, "percent": 43.1 }, "bytes": { "count": 8400000 }, "method": "GET", "protocol": "HTTP/1.1", "data": "/pricing" },
+            { "hits": { "count": 140, "percent": 14.0 }, "visitors": { "count": 70, "percent": 31.8 }, "bytes": { "count": 5200000 }, "method": "GET", "protocol": "HTTP/1.1", "data": "/blog/hello-world" },
+            { "hits": { "count": 90, "percent": 9.0 }, "visitors": { "count": 40, "percent": 18.1 }, "bytes": { "count": 3100000 }, "method": "POST", "protocol": "HTTP/1.1", "data": "/api/login" }
+        ],
+        "metadata": { "total": { "hits": 740, "visitors": 325, "bytes": 28700000 } }
+    },
+    "not_found": {
+        "data": [
+            { "hits": { "count": 20, "percent": 58.8 }, "visitors": { "count": 15, "percent": 60.0 }, "bytes": { "count": 40000 }, "method": "GET", "protocol": "HTTP/1.1", "data": "/wp-login.php" },
+            { "hits": { "count": 14, "percent": 41.2 }, "visitors": { "count": 10, "percent": 40.0 }, "bytes": { "count": 28000 }, "method": "GET", "protocol": "HTTP/1.1", "data": "/favicon.ico" }
+        ],
+        "metadata": { "total": { "hits": 34, "visitors": 25, "bytes": 68000 } }
+    },
+    "hosts": {
+        "data": [
+            { "hits": { "count": 120, "percent": 12.0 }, "visitors": { "count": 1, "percent": 0.4 }, "bytes": { "count": 4500000 }, "data": "203.0.113.10" },
+            { "hits": { "count": 88, "percent": 8.8 }, "visitors": { "count": 1, "percent": 0.4 }, "bytes": { "count": 3200000 }, "data": "198.51.100.24" }
+        ],
+        "metadata": { "total": { "hits": 208, "visitors": 2, "bytes": 7700000 } }
+    },
+    "os": {
+        "data": [
+            { "hits": { "count": 520, "percent": 52.0 }, "visitors": { "count": 130, "percent": 59.0 }, "bytes": { "count": 40000000 }, "data": "Windows" },
+            { "hits": { "count": 300, "percent": 30.0 }, "visitors": { "count": 60, "percent": 27.2 }, "bytes": { "count": 24000000 }, "data": "Macintosh" }
+        ],
+        "metadata": { "total": { "hits": 820, "visitors": 190, "bytes": 64000000 } }
+    },
+    "browsers": {
+        "data": [
+            { "hits": { "count": 610, "percent": 61.0 }, "visitors": { "count": 150, "percent": 68.1 }, "bytes": { "count": 47000000 }, "data": "Chrome" },
+            { "hits": { "count": 240, "percent": 24.0 }, "visitors": { "count": 45, "percent": 20.4 }, "bytes": { "count": 18000000 }, "data": "Safari" }
+        ],
+        "metadata": { "total": { "hits": 850, "visitors": 195, "bytes": 65000000 } }
+    },
+    "referring_sites": {
+        "data": [
+            { "hits": { "count": 60, "percent": 40.0 }, "visitors": { "count": 30, "percent": 45.0 }, "bytes": { "count": 900000 }, "data": "news.ycombinator.com" },
+            { "hits": { "count": 40, "percent": 26.6 }, "visitors": { "count": 20, "percent": 30.0 }, "bytes": { "count": 600000 }, "data": "google.com" }
+        ],
+        "metadata": { "total": { "hits": 100, "visitors": 50, "bytes": 1500000 } }
+    },
+    "status_codes": {
+        "data": [
+            { "hits": { "count": 820, "percent": 82.0 }, "visitors": { "count": 200, "percent": 90.9 }, "bytes": { "count": 70000000 }, "data": "200" },
+            { "hits": { "count": 80, "percent": 8.0 }, "visitors": { "count": 40, "percent": 18.1 }, "bytes": { "count": 4000000 }, "data": "301" },
+            { "hits": { "count": 34, "percent": 3.4 }, "visitors": { "count": 25, "percent": 11.3 }, "bytes": { "count": 68000 }, "data": "404" },
+            { "hits": { "count": 26, "percent": 2.6 }, "visitors": { "count": 12, "percent": 5.4 }, "bytes": { "count": 52000 }, "data": "500" }
+        ],
+        "metadata": { "total": { "hits": 960, "visitors": 277, "bytes": 74120000 } }
+    },
+    "visitors": {
+        "data": [
+            { "hits": { "count": 100, "percent": 10.0 }, "visitors": { "count": 22, "percent": 10.0 }, "bytes": { "count": 7800000 }, "data": "20240110" },
+            { "hits": { "count": 130, "percent": 13.0 }, "visitors": { "count": 30, "percent": 13.6 }, "bytes": { "count": 9800000 }, "data": "20240111" },
+            { "hits": { "count": 150, "percent": 15.0 }, "visitors": { "count": 34, "percent": 15.4 }, "bytes": { "count": 11000000 }, "data": "20240112" },
+            { "hits": { "count": 120, "percent": 12.0 }, "visitors": { "count": 26, "percent": 11.8 }, "bytes": { "count": 9000000 }, "data": "20240113" },
+            { "hits": { "count": 160, "percent": 16.0 }, "visitors": { "count": 36, "percent": 16.3 }, "bytes": { "count": 12500000 }, "data": "20240114" },
+            { "hits": { "count": 180, "percent": 18.0 }, "visitors": { "count": 40, "percent": 18.1 }, "bytes": { "count": 14000000 }, "data": "20240115" },
+            { "hits": { "count": 160, "percent": 16.0 }, "visitors": { "count": 32, "percent": 14.5 }, "bytes": { "count": 14400000 }, "data": "20240116" }
+        ],
+        "metadata": { "total": { "hits": 1000, "visitors": 220, "bytes": 78500000 } }
+    }
+}

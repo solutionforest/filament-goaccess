@@ -1,0 +1,11 @@
+/vendor
+/playground
+/plans
+composer.lock
+.phpunit.result.cache
+.phpunit.cache
+build
+.idea
+.vscode
+.DS_Store
+.gstack/
