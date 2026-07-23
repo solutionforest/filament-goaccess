@@ -1,6 +1,7 @@
 # Filament GoAccess
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/solution-forest/filament-goaccess.svg?style=flat-square)](https://packagist.org/packages/solution-forest/filament-goaccess)
+[![Tests](https://img.shields.io/github/actions/workflow/status/solutionforest/filament-goaccess/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/solutionforest/filament-goaccess/actions/workflows/tests.yml)
 [![Total Downloads](https://img.shields.io/packagist/dt/solution-forest/filament-goaccess.svg?style=flat-square)](https://packagist.org/packages/solution-forest/filament-goaccess)
 
 A standalone [Filament](https://filamentphp.com) plugin that turns [GoAccess](https://goaccess.io) web-log analytics into a **native, live dashboard** inside your admin panel — stat tiles, a traffic chart, a status-code breakdown, and ranked tables for requests, 404s, hosts, referrers, browsers and operating systems.
